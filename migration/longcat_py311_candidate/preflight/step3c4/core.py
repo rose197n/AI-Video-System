@@ -24,7 +24,7 @@ BASELINE = {
     "steps": 8, "mix_steps": 4, "mix_alpha": 1.0, "resolution": "720p",
     "native_width": 736, "native_height": 1248, "fps": 25,
     "chunk_frames": 93, "overlap_frames": 13, "segments": 4,
-    "workload_frames": 333, "seed": 42, "text_cfg": 1.0, "audio_cfg": 1.0,
+    "workload_frames": 333, "seed": 42, "text_cfg": 7.0, "audio_cfg": 3.0,
     "ref_img_index": 10, "mask_frame_range": 0, "attention": "fa2",
     "quantization": False, "compile_dit": False, "compile_vae": False,
 }
