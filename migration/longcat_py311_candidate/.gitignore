@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.whl
+*.deb
+*.tar.gz
+*.sqlite*
+*.local.json
+outputs/
+cache/
+state/

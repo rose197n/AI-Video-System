@@ -1,0 +1,4 @@
+/state/
+/outputs/
+*.approval.local.json
+*.authorization.local.json

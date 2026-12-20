@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.local.json
+state/
+cache/
+outputs/
+build/
+*.safetensors
+*.onnx
+*.mp4
+*.wav
+*.whl

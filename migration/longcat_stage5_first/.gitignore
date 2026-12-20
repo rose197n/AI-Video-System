@@ -1,0 +1,5 @@
+/inputs/
+/outputs/
+/state/
+/plans/first.local.json
+*.local.json

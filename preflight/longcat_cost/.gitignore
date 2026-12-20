@@ -1,0 +1,5 @@
+state/
+outputs/
+__pycache__/
+*.local.json
+*.pyc
