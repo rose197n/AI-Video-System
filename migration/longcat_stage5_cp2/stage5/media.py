@@ -33,7 +33,7 @@ def runner_command(job, executable):
     return [executable, '-B', '-u', RUNNER, '--checkpoint_dir', '/models/models/LongCat-Video-Avatar-1.6',
             '--model_type', 'avatar-v1.6', '--stage_1', 'ai2v', '--input_json', str(job/'input.json'),
             '--output_dir', str(job/'native'), '--resolution', '720p', '--num_segments', '4',
-            '--num_inference_steps', '8', '--text_guidance_scale', '1.0', '--audio_guidance_scale', '1.0',
+            '--num_inference_steps', '8', '--text_guidance_scale', '7.0', '--audio_guidance_scale', '3.0',
             '--context_parallel_size', '1', '--use_distill', '--lora_path', 'loraB/lora.safetensors',
             '--mix_steps', '4', '--mix_alpha', '1.0', '--ref_img_index', '10', '--mask_frame_range', '0']
 
